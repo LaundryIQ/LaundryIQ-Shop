@@ -1,0 +1,28 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero-shop",
+      "settings": {
+        "heading": "Smart laundry monitoring devices built for real shared spaces.",
+        "copy": "Use the LaundryIQ Smart Plug to detect cycles automatically, monitor machine state remotely, and give users a clearer experience."
+      }
+    },
+    "feature": {
+      "type": "product-feature",
+      "settings": {
+        "badge": "Smart Plug",
+        "title": "LaundryIQ Smart Plug",
+        "copy": "A minimal storefront for the LaundryIQ hardware line. The marketing site explains the vision; the shop should make buying feel direct and low-friction.",
+        "price": "$49.99",
+        "feature_title_one": "Washer and dryer path",
+        "feature_copy_one": "Theme structure is ready for outlet-specific variants later, even though the public store is intentionally deferred for now.",
+        "feature_title_two": "Connected product story",
+        "feature_copy_two": "Product, portal, dashboard, captive portal, and OTA flow all stay aligned because the shop lives in the same overall project context."
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "feature"
+  ]
+}

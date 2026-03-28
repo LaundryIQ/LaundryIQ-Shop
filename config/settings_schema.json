@@ -1,0 +1,32 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "LaundryIQ",
+    "theme_version": "1.0.0",
+    "theme_author": "LaundryIQ Team",
+    "theme_documentation_url": "https://github.com/LaundryIQ/LaundryIQ-Shop"
+  },
+  {
+    "name": "Brand",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brand_tagline",
+        "label": "Tagline",
+        "default": "Smart laundry monitoring for shared spaces"
+      },
+      {
+        "type": "color",
+        "id": "color_primary",
+        "label": "Primary color",
+        "default": "#0DA6E7"
+      },
+      {
+        "type": "color",
+        "id": "color_background",
+        "label": "Background color",
+        "default": "#0b1120"
+      }
+    ]
+  }
+]

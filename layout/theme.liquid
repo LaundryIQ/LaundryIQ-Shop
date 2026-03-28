@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="{{ settings.color_background | default: '#0b1120' }}">
+    <title>
+      {{ page_title }}
+      {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+      {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+    </title>
+    {{ content_for_header }}
+    {{ 'laundryiq.css' | asset_url | stylesheet_tag }}
+    <script src="{{ 'laundryiq.js' | asset_url }}" defer="defer"></script>
+  </head>
+  <body class="liq-theme">
+    <header class="site-header">
+      <div class="site-shell site-header__inner">
+        <a class="site-brand" href="{{ routes.root_url }}">
+          <span class="site-brand__name">LaundryIQ</span>
+          <span class="site-brand__label">Shop</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="https://laundryiq.app">Main site</a>
+          <a href="https://portal.laundryiq.app">Set up your device</a>
+          <a href="{{ routes.cart_url }}">Cart</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="MainContent" class="site-main" role="main" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-shell site-footer__inner">
+        <p>Smart laundry monitoring for shared spaces.</p>
+        <div class="site-footer__links">
+          <a href="https://laundryiq.app">LaundryIQ</a>
+          <a href="https://portal.laundryiq.app">Portal</a>
+          <a href="{{ routes.cart_url }}">Cart</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

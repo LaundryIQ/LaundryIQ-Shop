@@ -1,0 +1,54 @@
+<section class="section">
+  <div class="site-shell">
+    <div class="hero-card">
+      <div>
+        <span class="eyebrow">LaundryIQ Smart Plug</span>
+        <h1 class="hero-title">{{ section.settings.heading }}</h1>
+        <p class="hero-copy">{{ section.settings.copy }}</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="{{ routes.all_products_collection_url }}">Shop now</a>
+          <a class="btn btn--secondary" href="https://laundryiq.app">Learn more</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>Washer + dryer ready</strong>
+          <span class="meta-copy">Built around the LaundryIQ monitoring puck with outlet-specific variants.</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Portal-first setup</strong>
+          <span class="meta-copy">Customers claim the device through the dashboard, then connect WiFi through captive portal setup.</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Store deferred</strong>
+          <span class="meta-copy">Theme is production-shaped now, but public Shopify rollout is intentionally later.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero shop",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Smart laundry monitoring devices built for real shared spaces."
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Use the LaundryIQ Smart Plug to detect cycles automatically, monitor machine state remotely, and give users a clearer experience."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero shop"
+    }
+  ]
+}
+{% endschema %}

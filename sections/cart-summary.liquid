@@ -1,0 +1,56 @@
+<section class="section">
+  <div class="site-shell">
+    <div class="cart-card">
+      <h1 class="section-title">{{ section.settings.heading }}</h1>
+      {% if cart.item_count > 0 %}
+        {% for item in cart.items %}
+          <div class="cart-card__row">
+            <div>
+              <strong>{{ item.product.title }}</strong>
+              <div class="meta-copy">Qty {{ item.quantity }}</div>
+            </div>
+            <div>{{ item.final_line_price | money }}</div>
+          </div>
+        {% endfor %}
+        <div class="cart-card__row">
+          <strong>Subtotal</strong>
+          <strong>{{ cart.total_price | money }}</strong>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="/checkout">Checkout</a>
+          <a class="btn btn--secondary" href="{{ routes.all_products_collection_url }}">Continue shopping</a>
+        </div>
+      {% else %}
+        <p class="cart-empty">{{ section.settings.empty_copy }}</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="{{ routes.all_products_collection_url }}">Browse products</a>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cart summary",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your cart"
+    },
+    {
+      "type": "textarea",
+      "id": "empty_copy",
+      "label": "Empty cart copy",
+      "default": "Your cart is empty. When the public store goes live, this page will route customers directly into Shopify checkout."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cart summary"
+    }
+  ]
+}
+{% endschema %}

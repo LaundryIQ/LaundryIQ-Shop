@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "cart": {
+      "type": "cart-summary",
+      "settings": {
+        "heading": "Your cart",
+        "empty_copy": "Your cart is empty. This repo is ready for future Shopify rollout, but the public storefront is intentionally deferred until LaundryIQ is ready to sell."
+      }
+    }
+  },
+  "order": [
+    "cart"
+  ]
+}

@@ -1,0 +1,92 @@
+<section class="section">
+  <div class="site-shell">
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-card__image">
+          <div class="device-illustration" aria-hidden="true"></div>
+        </div>
+        <div class="product-card__body">
+          <p class="eyebrow">{{ section.settings.badge }}</p>
+          <h2 class="product-card__title">{{ section.settings.title }}</h2>
+          <p class="product-card__copy">{{ section.settings.copy }}</p>
+          <div class="meta-row">
+            <span class="price">{{ section.settings.price }}</span>
+            <a class="btn btn--primary" href="{{ routes.all_products_collection_url }}">View product</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3 class="section-title">{{ section.settings.feature_title_one }}</h3>
+          <p class="section-copy">{{ section.settings.feature_copy_one }}</p>
+        </div>
+        <div class="feature-card">
+          <h3 class="section-title">{{ section.settings.feature_title_two }}</h3>
+          <p class="section-copy">{{ section.settings.feature_copy_two }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product feature",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge",
+      "default": "Smart Plug"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "LaundryIQ Smart Plug"
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Description",
+      "default": "Monitors power draw to detect when a washer or dryer starts, runs, and finishes. Built for a cleaner customer experience and clearer operational visibility."
+    },
+    {
+      "type": "text",
+      "id": "price",
+      "label": "Display price",
+      "default": "$49.99"
+    },
+    {
+      "type": "text",
+      "id": "feature_title_one",
+      "label": "Feature title one",
+      "default": "Simple purchase path"
+    },
+    {
+      "type": "textarea",
+      "id": "feature_copy_one",
+      "label": "Feature copy one",
+      "default": "The shop should stay lightweight: show the product, reinforce confidence, and get customers to checkout without duplicating the entire marketing site."
+    },
+    {
+      "type": "text",
+      "id": "feature_title_two",
+      "label": "Feature title two",
+      "default": "Portal-ready flow"
+    },
+    {
+      "type": "textarea",
+      "id": "feature_copy_two",
+      "label": "Feature copy two",
+      "default": "After purchase, setup routes naturally into the LaundryIQ portal and dashboard experience instead of a disconnected account flow."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product feature"
+    }
+  ]
+}
+{% endschema %}

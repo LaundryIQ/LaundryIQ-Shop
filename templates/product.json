@@ -1,0 +1,20 @@
+{
+  "sections": {
+    "product": {
+      "type": "product-feature",
+      "settings": {
+        "badge": "Featured device",
+        "title": "LaundryIQ Smart Plug",
+        "copy": "Monitor machine state remotely and route users into the LaundryIQ portal after purchase. This template is intentionally minimal and purchase-focused.",
+        "price": "$49.99",
+        "feature_title_one": "Low-friction detail page",
+        "feature_copy_one": "Keep product detail pages focused on confidence, compatibility, and the purchase action.",
+        "feature_title_two": "Ready for later rollout",
+        "feature_copy_two": "The theme can mature before a public store exists, so visual and technical work are not blocked by Shopify timing."
+      }
+    }
+  },
+  "order": [
+    "product"
+  ]
+}

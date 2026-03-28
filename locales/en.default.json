@@ -1,0 +1,24 @@
+{
+  "general": {
+    "currency_symbol": "$",
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "sold_out": "Sold Out",
+    "unavailable": "Unavailable",
+    "learn_more": "Learn More",
+    "set_up_device": "Set up your device"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "checkout": "Checkout",
+    "empty": "Your cart is empty.",
+    "continue_shopping": "Continue Shopping"
+  },
+  "product": {
+    "quantity": "Quantity",
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "why_laundryiq": "Why LaundryIQ",
+    "compatible_outlets": "Compatible outlets"
+  }
+}
