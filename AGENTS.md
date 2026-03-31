@@ -10,6 +10,7 @@
 A minimal Shopify theme for selling the LaundryIQ Smart Plug.
 
 Shopify will eventually auto-deploy from this repo via GitHub integration:
+
 - `dev` is the active working branch
 - `main` is reserved for the future Shopify-connected production branch
 - Do NOT merge broken Liquid into `main` once Shopify is connected
