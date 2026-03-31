@@ -1,4 +1,4 @@
-# LaundryIQ Shop — Agent Context
+# LaundryIQ Shop - Agent Context
 
 > Shopify Liquid theme for shop.laundryiq.app
 > This repo root matches Shopify's required theme structure.
